@@ -144,7 +144,14 @@ if not QUERY_ID:
 
 INPUT_FILE = download_hsdes_query(QUERY_ID)
 WW_TAG = compute_ww_tag()
-SIGNATURE_NAME = "Asiya"
+
+# Resolve current Outlook user dynamically
+_outlook_app = win32com.client.Dispatch("Outlook.Application")
+_current_user = _outlook_app.Session.CurrentUser
+SENDER_EMAIL = _current_user.Address
+_display_name = _current_user.Name
+# Handle both "Last, First" (Exchange) and "First Last" formats
+SIGNATURE_NAME = _display_name.split(",")[-1].strip() if "," in _display_name else _display_name.split()[0]
 
 OUT_HTML = BASE_DIR / f"NVL_Hx_Unique_SIV_owned_sighting_status_mail_draft_{WW_TAG.replace(chr(39), '_')}.html"
 OUT_MSG  = BASE_DIR / f"NVL_Hx_Unique_SIV_owned_sighting_status_{WW_TAG.replace(chr(39), '_')}_DRAFT.msg"
@@ -470,7 +477,7 @@ except Exception as e:
 
 outlook = win32com.client.Dispatch("Outlook.Application")
 mail = outlook.CreateItem(0)
-mail.To = "asiya.begum.sh@intel.com"
+mail.To = SENDER_EMAIL
 mail.Subject = SUBJECT
 mail.HTMLBody = html_body
 mail.Save()

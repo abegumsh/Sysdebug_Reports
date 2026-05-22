@@ -21,4 +21,5 @@ HSD Download/NVL_Hx_*.csv
 .DS_Store
 Thumbs.db
 *.swp
-.vscode/
+.vscode/settings.json
+.vscode/launch.json
