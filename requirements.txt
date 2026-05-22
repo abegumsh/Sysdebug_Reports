@@ -1,0 +1,7 @@
+pandas
+openpyxl
+requests
+requests-kerberos
+pywin32
+matplotlib
+urllib3

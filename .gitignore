@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated output files (may contain sensitive HSDES data)
+HSD Download/hsdes_response_*.xlsx
+HSD Download/NVL_Hx_*.html
+HSD Download/NVL_Hx_*.msg
+HSD Download/NVL_Hx_*.csv
+
+# Keep mapping input files
+!HSD Download/Domains.csv
+!HSD Download/IP_Mapping.xlsx
+!HSD Download/QRC.xlsx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/

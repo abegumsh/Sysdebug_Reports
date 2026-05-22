@@ -1,0 +1,85 @@
+qrc_vector,id,title,exposure,priority,domain_debug,owner,days_open
+DPMO,14027415916,[NVLHX][DPMO][GC] [NVLH]System got hung with 0005 having PCD/PCH PMC looping at Phase3 of Boot flow with PCD constantly getting PD alert during Sx KPI,1-critical,p2-high,PM,jatinshr,37
+Functional,14027429650,[NVL_Hx][RVP-02][EXT-2]Sporadically WIN32K_POWER_CLOCKWATCH_TIMTOUT 100% BSOD Observed Type-C and TBT device connected after Sx cycles,1-critical,p2-high,GMD,jramamox,36
+DPMO,16030288188,[NVL-Hx][GC][DPMO]Incorrect PCode Temperature Reporting Leads to Thermal Shutdown in S4/FS Kpi,1-critical,p2-high,Thermal,aimam,13
+Functional,14027642514,[NVL-Hx][DC1][Corp][A1] DPC_Watchdog_Violation(0x133) BSOD and System slowness observed after connecting OV13B and OV08x40 cameras.,1-critical,p2-high,imaging,bnagalak,10
+DPMO,16030377316,[NVL HX] SUT observed LKD BUGCODE_USB3_DRIVER (144) pointing to FAILURE_BUCKET_ID:  LKD_0x144_HOST_SYSTEM_ERROR_USBXHCI!rt,1-critical,p2-high,IO/TCSS,rkannapp,2
+Functional,16029548998,[NVL-Hx][A1] [GC] Two 6400 SAGV points were observed when checking SAGV points using pythonsv,2-high,p2-high,memory,srajbhan,107
+DPMO,16030001754,[NVLHX][GC][DC1][DPMO] Observed System hit caterror due to PMC hung waiting for response from pCode WA (Punit asserting pmsync_pmdown_own_req before XTAL is stable),2-high,p2-high,PM,nsaha,50
+Functional,14027268118,[NVLHX][Conc][GC]Observed Display resolution downgrade from 2880x1800 to 1440x900(FHD) during AINPUCamera_MountainSeed,2-high,p2-high,GMD,ffathima,49
+Functional,22022181631,"[NVL][Hx] With Headless ifwi ,Blank KVM display observed when in lid close mode",2-high,p2-high,Security,soundar1,43
+Functional/PM,14027405109,[NVL-HX][CONS][EXT-06]: System got unexpected restart/shutdown and went to Automatic Repair Page during S4 Cycling,2-high,p2-high,PM,mjodwal,38
+DPMT,14027414303,"[NVL-HX][DC2][DPMT]SUT got hung after FW global reset due to slp_lvl_rsp_err, (No TCSS Response to slp_lvl_req)",2-high,p2-high,PM,mjodwal,37
+DPMO,16030203680,[NVL-HX][DPMO][GC]Observed yellow bang on Intel(R) Ethernet Connection (28) I219-LM controller (code 43) during S4,2-high,p2-high,connectivity,gandavar,23
+Functional,14027652505,[NVL-HX][NVL-H][[Security]Frequently ME(CSME) is getting disabled in Bios,2-high,p2-high,Security,rahulrud,9
+Functional,16030311915,[NVL-Hx][GC][DC1][CONS][CORP]: Lenovo TBT4 Dock not enumerating behind JBR TCP Port with real battery connected,2-high,p2-high,IO/TCSS,rkannapp,9
+Functional,14027672822,"[NVL-Hx][PPV] Observed Yellow Bang on ""Unknown USB Device"" after loading OS or Sx cycling",2-high,p2-high,IO/TCSS,rkannapp,8
+automation,16030352569,[NGA][AUTOMATION][NVLHX][DC1]-failed to create And Join Teams Meeting_remove Teams Cache In Host,2-high,p2-high,AI,nan,6
+automation,16030352776,[NGA][AUTOMATION][NVLHX][DC1]-failed to get camera information,2-high,p2-high,AI,rkp,6
+automation,16030353086,[NGA][AUTOMATION][NVLHX][DC1]- failed to verify fast forword audio quality,2-high,p2-high,Audio,nrsx,6
+automation,14027690576,[ NGA][AUTOMATION][NVLHX][DC1]-Failed in launch Record And Close Audacity,2-high,p2-high,Audio,nrsx,6
+automation,14027690696,"[NGA][AUTOMATION][NVLHX][DC1]-Throwing: ""Error_Code: HDMI_PlugIn_Failed_0720 - Failed to plug-in HDMI""",2-high,p2-high,Audio,nrsx,6
+automation,14027690737,"[NGA][AUTOMATION][NVLHX][DC1]-Target is not reachable, retrying monitor service up status check in 10 seconds",2-high,p2-high,Security,nan,6
+Functional/PM,14027691122,"[NVL-H/Hx]With firmware protection enabled, performing the restart using Restart button causes the system to enter S5 and then wake up automatically",2-high,p2-high,Security,rahulrud,6
+Functional/PM,16030411795,[NVL-HX][Retimer Regression]System automatically resumes from S4 When TBT Dock is connected [Consumer IFWI Specific],2-high,p2-high,IO/TCSS,rkannapp,1
+DPMO,14026750143,[NVL_Hx][GC][DPMO] SUT got caterror with ABCS at PCODE_MCA: DISPLAY_PMREQ_TIMEOUT - Display waiting for PM response (block_de_traffic_ack = true) during S4 cycling,3-medium,p3-medium,PM,nsaha,107
+Functional,16029664811,[NVL-Hx] Socwatch not listing GT Temperature telemetry data,3-medium,p3-medium,Thermal,tparthas,91
+Functional/PM,14026884323,[NVL-Hx] Observing lower power values in PTAT compared to Idle and CS states in SoC telemetry data,3-medium,p3-medium,Thermal,tparthas,91
+Functional/PM,16029844968,[NVL Hx] System is not entering D3 Hot/cold Residency with Graphics Card in x8 PCIe slot,3-medium,p2-high,GMD,parvath1,69
+Functional/PM,16029964045,[NVL_Hx][DC1]Sporadically SLP-S0 and PC10 residency observed in less than 90%,3-medium,p4-low,OS,gandavar,55
+Functional,16029982148,[NVL-Hx] eDP freeze observed sporadically after keeping the system in idle scenario,3-medium,p3-medium,GMD,mrajam2x,52
+DPMO,16029994145,[NVLHX][GC][Conc/DPMO]Observed Pcode MCA GPSB_MESSAGE_CHANNEL_TIMEOUT with run busy Set pointing to dest 0x5a (SB_PORTID_MC0),3-medium,p3-medium,PM,nsaha,51
+Functional,14027251985,[NVLHX][GC][Conc] System observed BSOD: Clock_Watchdog_Timeout(0%) with valid NcCfgRd pending from/to core during AudioCNVi,3-medium,p3-medium,PM,gdharmes,50
+Functional,14027252085,[NVLHX][GC][Conc][System observed BSOD: Clock_Watchdog_Timeout(0%) with Rob Timeout on compute Atom module during IO (TCSS)_Mountainseed,3-medium,p3-medium,PM,gdharmes,50
+Functional,14027283931,[NVLHX][GC][Conc]  Observed “DPLinkBWSet”  & DPLaneCountSet during AudioCNVi_MountainSeed KPI,3-medium,p3-medium,GMD,ajithbsx,48
+DPMO,14027322073,[NVLHx][GC][DPMO/T]:Observed BSOD with SC: PAGE_FAULT_IN_NONPAGED_AREA(0x50) during FS cycling[Memory Corruption],3-medium,p3-medium,PM,gdharmes,44
+Functional,16030046265,"[NVL-HX][A1] Intel Processor Trace capture (IPT) to System Memory getting struck at ""g"" cmd in IDE",3-medium,p3-medium,Debug,gkavala,44
+PnP,15019149669,[NVL-Hx][LP5x-RVP032][A1] Teams 3x3 15fps power is high,3-medium,p2-high,PnP,huitaoca,43
+Functional,14027390576,[NVL-Hx][A1]:Unable to reach PL2 in Hx,3-medium,p3-medium,Thermal,aimam,40
+DPMO,16030103030,[NVLHX][DPMO][GC]Sut observed PCODE MCA FOVEROS_D2D_RUN_BUSY_TIMEOUT causing ROB_TIMEOUT during WR cycles,3-medium,p3-medium,PM,gdharmes,37
+DPMO,16030114841,"[NVLHX][DPMO][DC1] System hung on Post code df4v pointing to ""early_RDMPR_Timing_2D"" with is MRC calibration related to Read data margin",3-medium,p3-medium,PM,gdharmes,37
+nan,16030133741,[NVLHX][Conc][GC][Concurrency]Sut observed BSOD Clock Watchdog Timeout (0%) while PCD PMC is waiting for flowprep ack from pg5_pma2 (0xFC04) and PCH PMC is waiting for !pltrstBTriggered,3-medium,p3-medium,PM,gdharmes,34
+DPMO,16030151254,[NVLHX][GC][DPMO]  PCD PMC is waiting for CFI_D2D_RESOURCE_PARK_ACK but we are getting NACK continuosly,3-medium,p3-medium,PM,gdharmes,30
+DPMO,16030154266,[NVLHX][DPMO][GC] SUT got hung with PC:ABCS with DMU0 in reset phase and PMC is looping at sendRawPosted,3-medium,p3-medium,PM,arifahmx,30
+DPMO,16030167506,[NVL Hx]SUT hung/CATERR observed with PC AC10 during S5/WR cycling,3-medium,p2-high,PM,gdharmes,29
+Functional/PM,14027511044,[NVL-Hx][Cirrus Logic][Ext. Val] Observed BSOD UNEXPECTED_STORE_EXCEPTION (154) During WR Cycles,3-medium,p3-medium,Audio,osowole,28
+DPMO,16030172370,[NVLHX][GC][DPMO] Observed BSOD WHEA_UNCORRECTABLE_ERROR(0X124) 0% PC:AC10 with Arg1 = 0x4 during WR cycling,3-medium,p3-medium,PM,gdharmes,28
+Functional,16030183704,[NVLHX] [Concurrency] [GC] Observed  Application Error 1000 is pointing to superposition.exe during Virtualization_MountainSeed,3-medium,p3-medium,GMD,parvath1,27
+Functional,16030183855,[NVLHX] [Concurrency] [GC] Observed failed to capture the Photo during MemoryStorage_MountainSeed,3-medium,p3-medium,imaging,bnagalak,27
+DPMO,14027535469,[NVLHX] [GC] [DPMO] System hit ROB-TIMEOUT on Atom-LP (Hub Die) due to transaction stuck in XQ,3-medium,p3-medium,PM,nsaha,24
+DPMO,14027542626,[NVLHX][GC][DPMO] Observed bug check KMODE_EXCEPTION_NOT_HANDLED (1e) pointing to ntkrnlmp.exe during FS cycle,3-medium,p3-medium,PM,mjodwal,23
+Functional,14027545572,[NVLHX][Concurrency][GC] System observed cat error pointing to DMU PMSB_MESSAGE_CHANNEL_TIMEOUT (0081H) while running IO(TCSS)_MountainSeed WL,3-medium,p3-medium,PM,gdharmes,23
+Functional,22022262930,[NVLHx][Tool][Tracehub]] Powertrace showing large time intervals along with stairstepping in middle of traces,3-medium,p2-high,Debug,gkavala,20
+Functional,14027593794,[NVL-HX/H][DC1][COR] CIRA connection not established between Host and RVP with TBT5 Commercial Dock Connected,3-medium,p3-medium,Security,rahulrud,16
+Functional,14027612412,Verify NPU driver for D0 and D3 states _platform.Nova Lake.nvl-trunk-Hx_DC3,3-medium,p3-medium,AI,sathis8x,14
+Functional,16030277920,[NVL-Hx][NVL-H] System hits hard hung with PCD PMC stuck in 'CommonPrepFlow' while doing BIOS changes followed by 'Reset,3-medium,p3-medium,PM,nsaha,14
+automation,14027613575,[Automation] Failed in hot Plug Usb Verification,3-medium,p3-medium,IO/TCSS,sathis8x,14
+Functional/PM,16030271413,System observed EventID[1001]-Application Error BackgroundTaskHost.exe in ISCT Error Summary During DPMO S5 KPI,3-medium,p2-high,PM,mdghulax,14
+automation,16030283344,NVL-HX[Graphics]Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it,3-medium,p3-medium,GMD,mbodirex,13
+automation,16030283587,"[NVLHX-DC3][WIFI] failed in Throwing: ""Error_Code: CFG_WIFIProfiles_NotAdded_1108 - No profiles added.""",3-medium,p3-medium,connectivity,mbodirex,13
+Functional,14027642956,"[NVL-HX][DC1] System hit 'UNCORE PCU bank: MSCOD=SHUTDOWN_REASON_MCE_MCIP_SET (0002H), MCACOD=SHUTDOWN_SUPPRESSION_ERROR (040CH)",3-medium,p3-medium,PM,nsaha,10
+DPMO,16030312593,[NVLHX][GC]observed Automatic Recovery page with PC:0000 during WR KPI,3-medium,p3-medium,PM,ramjimax,9
+Functional,14027653715,[NVL-Hx] WHEA_UNCORRECTABLE_ERROR(0x124) Observed sporadically during hot plug/Unplg HDMI display and Multiple display scenarios,3-medium,p3-medium,GMD,ffathima,9
+DPMO,14027653762,"[NVL-HX][DC2][DPMO] System hit ""MSCOD=THREE_STRIKE (E1C1H), MCACOD=INTERNAL_TIMER (0400H)"" but no Statuscope couldn't be collected",3-medium,p3-medium,PM,nsaha,9
+Functional/PM,16030313511,[NVL-HX][GC][Concurrency]System observed BSOD with KERNEL_SECURITY_CHECK_FAILURE (139) pointing to PCMark10-Storage.exe during MemoryStorage_MountainSeed,3-medium,p3-medium,PM,nithyapr,9
+Functional,16030314549,"[NVL-HX][CORP][CONS][LTSC]: VCIP - IPA Log is not capturing required data and unable to find the IPA Supporters, Unknown(0v0o0t0) error throwing during teams call",3-medium,p3-medium,Audio,osowole,9
+DPMO,14027672875,[NVL-Hx][GC][DPMO]Observed Hung with PC: B504 during FS KPI.,3-medium,p3-medium,PM,jatinshr,8
+DPMT,14027671374,[NVL-Hx][GC][DPMT]System got hung at PC:B504 while PCH waiting for VW_PLTRST to be asserted due to PCD struck at common prep flow during DPMT WL,3-medium,p3-medium,PM,jatinshr,8
+Functional/PM,22022328902,[NVL-Hx][DC1][DPMO]System got CATERROR  with PC:ABCS with PCode stalled at PKGC FSM BCLK entry while running S4/FS cycles,3-medium,p3-medium,PM,jatinshr,7
+Functional,14027681098,[NVL-Hx][GC][Gaming] Observed freeze followed by crash after launching Tank Head game,3-medium,p3-medium,GMD,mrajam2x,7
+Functional/PM,16030341919,[SURFACE-EE][NVL][Cons][A1][PST][CO_VAL: S/W drips:58% and H/W drips:0% due to Wi-Fi  driver (Intel(R) Wi-Fi 7 BE201 320MHz (\_SB.PC00.CNVW) - Wi-Fi card Fillmore peak,3-medium,p3-medium,connectivity,sbadombe,6
+automation,16030353557,[Deployement][NVL-Hx] [DC2] [Audio] failed in SDR recording start & stop/unable to copy Winpsem logs,3-medium,p3-medium,Audio,nbingi,6
+DPMT,16030353693,[NVL-Hx][GC][CVT] Observed LKDs with bug check VIDEO_ENGINE_TIMEOUT_DETECTED (141)pointing to igdkmdn64.sys() with multiple failure bucket IDs while running Openvino Benchmark test through CVT,3-medium,p3-medium,PM,riteshra,6
+Functional,14027690815,[NVL-Hx]RVP3-EXT5][CVS]NVME is not enumerating in the PXPC port with SABRE IFWI.,3-medium,p3-medium,storage,sbasia,6
+DPMO,14027691164,[NVLHX][DC1][DPMO] Observed SUT got Caterror with PC:AbCS during FS cycling,3-medium,p3-medium,PM,gdharmes,6
+PnP,16030354541,[NVL-Hx][B0][PnP]Vulkan Ray tracing not compatible on  B0,3-medium,p3-medium,PnP,singhha1,6
+DPMO,14027700187,"[NVLHX][GC][DPMO]""System got hung PC0005 with TOR_TIMEOUT pointing to WIFI"" during WR cycle",3-medium,p3-medium,PM,gandavar,3
+DPMO,14027700586,[NVLHX][DC1]DPMO]: SUT got CATERR with MCA GCACHELLC_ERROR with valid entries in TOR and CCF while running FS cycles,3-medium,p3-medium,PM,nsaha,3
+Functional/PM,13015183785,[NVL-Hx][AMT][RCO] Redundant S5 transitions observed during RCO PowerCycle from CS (PC 01C5),3-medium,p2-high,PM,gchannak,3
+DPMO,14027711707,[NVLHX][GC]System observed multiple BSODs due to SocWatch driver during Prime95-d Driller/IO Meter,3-medium,p3-medium,PM,mjodwal,2
+DPMO,14027711870,[NVLHX][GC]System got hung at PC:0000 with MSCOD ROB_Timeout having WriteBack valid entry in atom core,3-medium,p3-medium,PM,jatinshr,2
+DPMO,16030377894,[NVLHX][DC2][DPMO]SUT got caterror with MCA pointing to DISPLAYSS_PMA_IP_READY_TIMEOUT (0091H) during WR/CS cycles,3-medium,p3-medium,PM,nirajdut,2
+Functional,14027712545,[NVL_Hx][LTSC][ECG][RVP33][BOM2]Ambient Light Sensor functionality is not working,3-medium,p3-medium,GMD,subashin,2
+Functional,16030383680,"[NVL Hx A1][LTSC][ECG] ""I2C HID device"" YB observed in DM with Touch pad connected",3-medium,p3-medium,human_input,subashin,2
+Functional,14027722195,[NVL-HX][GC][Concurrency]Observed the LKD “VIDEO_ENGINE_TIMEOUT_DETECTED (141)” with LKD_0x141_DxgKdxFailed_IMAGE_igdkmdn64.sys_NVL_HWS_TRINITY11_PAGEFAULT,3-medium,p3-medium,GMD,parvath1,1
+Functional,14027624247,[NVL-Hx][A0] CSE/BIOS Traces are not capturing over T2 Application,4-low,p4-low,Debug,gkavala,13
